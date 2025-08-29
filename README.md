@@ -3,6 +3,10 @@
 API REST para gestionar un sistema de coworking con sedes, recursos (salas, cabinas, etc.) y reservas.
 Incluye autenticación JWT, validaciones, subida de imágenes de usuario y seed desde CSV.
 
+## URL de la pagina subida vercel
+
+[https://practica-final-backend.vercel.app/](https://practica-final-backend.vercel.app/)
+
 ## ¿Qúe realiza esta API?
 
 - CRUD de Usuarios, Sedes (Locations) y Recursos (Resources)
@@ -50,7 +54,7 @@ npm run start
 ### Users
 
 ```sh
-127.0.0.1:3000/users
+URL/users
 ```
 
 | Método | Ruta      | Cuerpo      | Descripción                               |
@@ -66,7 +70,7 @@ npm run start
 ### Locations
 
 ```sh
-127.0.0.1:3000/locations
+URL/locations
 ```
 
 | Método | Ruta | Cuerpo          | Descripción                                |
@@ -80,7 +84,7 @@ npm run start
 ### Resources
 
 ```sh
-127.0.0.1:3000/resources
+URL/resources
 ```
 
 | Método | Ruta                                                             | Cuerpo                                                   | Descripción                                |
@@ -95,7 +99,7 @@ npm run start
 ### Bookings
 
 ```sh
-127.0.0.1:3000/bookings
+URL/bookings
 ```
 
 #### Usuario
@@ -119,3 +123,4 @@ npm run start
 ## Licencia
 
 MIT
+

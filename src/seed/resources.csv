@@ -1,0 +1,101 @@
+locationSlug,name,type,capacity,amenities,status
+cowork-centro,Sala centro 1,meeting_room,6,tv;hdmi;pizarra,bookable
+cowork-norte,Desk CN-1,hot_desk,1,,bookable
+cowork-gracia,Cabina gracia 1,phone_booth,1,insonorizada,bookable
+cowork-eixample,Sala eixample 1,meeting_room,10,tv;hdmi;pizarra,bookable
+cowork-ruzafa,Desk CR-1,hot_desk,1,,bookable
+cowork-triana,Cabina triana 1,phone_booth,1,insonorizada,bookable
+cowork-abando,Sala abando 1,meeting_room,4,tv;hdmi;pizarra,bookable
+cowork-soho,Desk CS-1,hot_desk,1,,bookable
+cowork-centro,Cabina centro 1,phone_booth,1,insonorizada,bookable
+cowork-norte,Sala norte 1,meeting_room,8,tv;hdmi;pizarra,bookable
+cowork-gracia,Desk CG-1,hot_desk,1,,bookable
+cowork-eixample,Cabina eixample 1,phone_booth,1,insonorizada,bookable
+cowork-ruzafa,Sala ruzafa 1,meeting_room,8,tv;hdmi;pizarra,bookable
+cowork-triana,Desk CT-1,hot_desk,1,,bookable
+cowork-abando,Cabina abando 1,phone_booth,1,insonorizada,bookable
+cowork-soho,Sala soho 1,meeting_room,4,tv;hdmi;pizarra,bookable
+cowork-centro,Desk CC-1,hot_desk,1,,maintenance
+cowork-norte,Cabina norte 1,phone_booth,1,insonorizada,bookable
+cowork-gracia,Sala gracia 1,meeting_room,10,tv;hdmi;pizarra,bookable
+cowork-eixample,Desk CE-1,hot_desk,1,,bookable
+cowork-ruzafa,Cabina ruzafa 1,phone_booth,1,insonorizada,bookable
+cowork-triana,Sala triana 1,meeting_room,10,tv;hdmi;pizarra,bookable
+cowork-abando,Desk CA-1,hot_desk,1,,maintenance
+cowork-soho,Cabina soho 1,phone_booth,1,insonorizada,bookable
+cowork-centro,Sala centro 2,meeting_room,10,tv;hdmi;pizarra,bookable
+cowork-norte,Desk CN-2,hot_desk,1,,bookable
+cowork-gracia,Cabina gracia 2,phone_booth,1,insonorizada,bookable
+cowork-eixample,Sala eixample 2,meeting_room,4,tv;hdmi;pizarra,bookable
+cowork-ruzafa,Desk CR-2,hot_desk,1,,bookable
+cowork-triana,Cabina triana 2,phone_booth,1,insonorizada,bookable
+cowork-abando,Sala abando 2,meeting_room,8,tv;hdmi;pizarra,bookable
+cowork-soho,Desk CS-2,hot_desk,1,,bookable
+cowork-centro,Cabina centro 2,phone_booth,1,insonorizada,bookable
+cowork-norte,Sala norte 2,meeting_room,8,tv;hdmi;pizarra,bookable
+cowork-gracia,Desk CG-2,hot_desk,1,,bookable
+cowork-eixample,Cabina eixample 2,phone_booth,1,insonorizada,maintenance
+cowork-ruzafa,Sala ruzafa 2,meeting_room,4,tv;hdmi;pizarra,bookable
+cowork-triana,Desk CT-2,hot_desk,1,,bookable
+cowork-abando,Cabina abando 2,phone_booth,1,insonorizada,bookable
+cowork-soho,Sala soho 2,meeting_room,6,tv;hdmi;pizarra,bookable
+cowork-centro,Desk CC-2,hot_desk,1,,bookable
+cowork-norte,Cabina norte 2,phone_booth,1,insonorizada,bookable
+cowork-gracia,Sala gracia 2,meeting_room,8,tv;hdmi;pizarra,bookable
+cowork-eixample,Desk CE-2,hot_desk,1,,bookable
+cowork-ruzafa,Cabina ruzafa 2,phone_booth,1,insonorizada,bookable
+cowork-triana,Sala triana 2,meeting_room,4,tv;hdmi;pizarra,bookable
+cowork-abando,Desk CA-2,hot_desk,1,,bookable
+cowork-soho,Cabina soho 2,phone_booth,1,insonorizada,bookable
+cowork-centro,Sala centro 3,meeting_room,10,tv;hdmi;pizarra,maintenance
+cowork-norte,Desk CN-3,hot_desk,1,,bookable
+cowork-gracia,Cabina gracia 3,phone_booth,1,insonorizada,bookable
+cowork-eixample,Sala eixample 3,meeting_room,10,tv;hdmi;pizarra,maintenance
+cowork-ruzafa,Desk CR-3,hot_desk,1,,bookable
+cowork-triana,Cabina triana 3,phone_booth,1,insonorizada,bookable
+cowork-abando,Sala abando 3,meeting_room,10,tv;hdmi;pizarra,bookable
+cowork-soho,Desk CS-3,hot_desk,1,,bookable
+cowork-centro,Cabina centro 3,phone_booth,1,insonorizada,maintenance
+cowork-norte,Sala norte 3,meeting_room,10,tv;hdmi;pizarra,bookable
+cowork-gracia,Desk CG-3,hot_desk,1,,bookable
+cowork-eixample,Cabina eixample 3,phone_booth,1,insonorizada,bookable
+cowork-ruzafa,Sala ruzafa 3,meeting_room,4,tv;hdmi;pizarra,bookable
+cowork-triana,Desk CT-3,hot_desk,1,,maintenance
+cowork-abando,Sala abando 4,meeting_room,8,tv;hdmi;pizarra,maintenance
+cowork-soho,Desk CS-4,hot_desk,1,,bookable
+cowork-centro,Sala centro 4,meeting_room,4,tv;hdmi;pizarra,bookable
+cowork-norte,Desk CN-4,hot_desk,1,,bookable
+cowork-gracia,Sala gracia 3,meeting_room,4,tv;hdmi;pizarra,bookable
+cowork-eixample,Desk CE-3,hot_desk,1,,bookable
+cowork-ruzafa,Desk CR-4,hot_desk,1,,bookable
+cowork-triana,Desk CT-4,hot_desk,1,,bookable
+cowork-abando,Desk CA-3,hot_desk,1,,bookable
+cowork-soho,Desk CS-5,hot_desk,1,,bookable
+cowork-centro,Desk CC-3,hot_desk,1,,bookable
+cowork-norte,Desk CN-5,hot_desk,1,,bookable
+cowork-gracia,Desk CG-4,hot_desk,1,,bookable
+cowork-eixample,Desk CE-4,hot_desk,1,,bookable
+cowork-ruzafa,Desk CR-5,hot_desk,1,,bookable
+cowork-triana,Desk CT-5,hot_desk,1,,bookable
+cowork-abando,Desk CA-4,hot_desk,1,,bookable
+cowork-soho,Desk CS-6,hot_desk,1,,bookable
+cowork-centro,Desk CC-4,hot_desk,1,,bookable
+cowork-norte,Desk CN-6,hot_desk,1,,bookable
+cowork-gracia,Desk CG-5,hot_desk,1,,bookable
+cowork-eixample,Desk CE-5,hot_desk,1,,bookable
+cowork-ruzafa,Desk CR-6,hot_desk,1,,bookable
+cowork-triana,Desk CT-6,hot_desk,1,,maintenance
+cowork-abando,Desk CA-5,hot_desk,1,,bookable
+cowork-soho,Desk CS-7,hot_desk,1,,bookable
+cowork-centro,Desk CC-5,hot_desk,1,,bookable
+cowork-norte,Desk CN-7,hot_desk,1,,bookable
+cowork-gracia,Desk CG-6,hot_desk,1,,bookable
+cowork-eixample,Desk CE-6,hot_desk,1,,bookable
+cowork-ruzafa,Desk CR-7,hot_desk,1,,bookable
+cowork-triana,Desk CT-7,hot_desk,1,,bookable
+cowork-abando,Desk CA-6,hot_desk,1,,bookable
+cowork-soho,Desk CS-8,hot_desk,1,,bookable
+cowork-centro,Desk CC-6,hot_desk,1,,bookable
+cowork-norte,Desk CN-8,hot_desk,1,,bookable
+cowork-gracia,Desk CG-7,hot_desk,1,,bookable
+cowork-eixample,Desk CE-7,hot_desk,1,,bookable

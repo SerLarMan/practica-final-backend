@@ -1,0 +1,29 @@
+locationSlug,resourceName,userEmail,startAt,endAt,status
+cowork-abando,Sala abando 2,user4@demo.com,2025-09-05T11:00:00.000Z,2025-09-05T13:00:00.000Z,confirmed
+cowork-eixample,Desk CE-4,user16@demo.com,2025-09-17T13:00:00.000Z,2025-09-17T14:00:00.000Z,confirmed
+cowork-centro,Desk CC-1,user19@demo.com,2025-09-08T07:00:00.000Z,2025-09-08T08:00:00.000Z,confirmed
+cowork-eixample,Cabina eixample 1,user2@demo.com,2025-09-07T07:00:00.000Z,2025-09-07T08:00:00.000Z,confirmed
+cowork-eixample,Desk CE-3,user17@demo.com,2025-09-13T07:00:00.000Z,2025-09-13T08:00:00.000Z,confirmed
+cowork-norte,Desk CN-7,user7@demo.com,2025-09-13T10:00:00.000Z,2025-09-13T11:00:00.000Z,confirmed
+cowork-triana,Desk CT-5,user13@demo.com,2025-09-10T13:00:00.000Z,2025-09-10T14:00:00.000Z,confirmed
+cowork-gracia,Cabina gracia 2,user13@demo.com,2025-09-15T14:00:00.000Z,2025-09-15T15:00:00.000Z,confirmed
+cowork-soho,Sala soho 1,user14@demo.com,2025-09-16T09:00:00.000Z,2025-09-16T11:00:00.000Z,confirmed
+cowork-triana,Desk CT-7,user1@demo.com,2025-09-17T10:00:00.000Z,2025-09-17T11:00:00.000Z,confirmed
+cowork-norte,Desk CN-1,user11@demo.com,2025-09-04T08:00:00.000Z,2025-09-04T09:00:00.000Z,confirmed
+cowork-eixample,Sala eixample 1,user7@demo.com,2025-09-18T10:00:00.000Z,2025-09-18T13:00:00.000Z,confirmed
+cowork-gracia,Sala gracia 1,user3@demo.com,2025-09-09T08:00:00.000Z,2025-09-09T11:00:00.000Z,confirmed
+cowork-centro,Desk CC-5,user12@demo.com,2025-09-07T10:00:00.000Z,2025-09-07T11:00:00.000Z,confirmed
+cowork-ruzafa,Desk CR-6,user10@demo.com,2025-09-18T08:00:00.000Z,2025-09-18T09:00:00.000Z,confirmed
+cowork-soho,Desk CS-7,user14@demo.com,2025-09-20T15:00:00.000Z,2025-09-20T16:00:00.000Z,confirmed
+cowork-abando,Cabina abando 2,user14@demo.com,2025-09-22T07:00:00.000Z,2025-09-22T08:00:00.000Z,confirmed
+cowork-ruzafa,Sala ruzafa 2,user14@demo.com,2025-09-10T12:00:00.000Z,2025-09-10T14:00:00.000Z,confirmed
+cowork-norte,Desk CN-7,user19@demo.com,2025-09-23T15:00:00.000Z,2025-09-23T16:00:00.000Z,confirmed
+cowork-soho,Sala soho 2,user11@demo.com,2025-09-01T11:00:00.000Z,2025-09-01T13:00:00.000Z,confirmed
+cowork-ruzafa,Cabina ruzafa 2,user7@demo.com,2025-09-05T11:00:00.000Z,2025-09-05T12:00:00.000Z,confirmed
+cowork-soho,Sala soho 2,user15@demo.com,2025-09-05T12:00:00.000Z,2025-09-05T14:00:00.000Z,confirmed
+cowork-norte,Sala norte 1,user13@demo.com,2025-09-02T11:00:00.000Z,2025-09-02T13:00:00.000Z,confirmed
+cowork-ruzafa,Sala ruzafa 2,user9@demo.com,2025-09-17T12:00:00.000Z,2025-09-17T15:00:00.000Z,confirmed
+cowork-triana,Cabina triana 1,user3@demo.com,2025-09-19T14:00:00.000Z,2025-09-19T15:00:00.000Z,confirmed
+cowork-centro,Sala centro 4,user7@demo.com,2025-09-16T15:00:00.000Z,2025-09-16T17:00:00.000Z,confirmed
+cowork-triana,Cabina triana 1,user9@demo.com,2025-09-13T08:00:00.000Z,2025-09-13T09:00:00.000Z,confirmed
+cowork-ruzafa,Desk CR-1,user13@demo.com,2025-09-06T09:00:00.000Z,2025-09-06T10:00:00.000Z,confirmed

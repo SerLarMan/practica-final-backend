@@ -1,0 +1,9 @@
+name,slug,address,city,country,amenities,status
+Cowork Centro,cowork-centro,C/ Mayor 10,Madrid,España,wifi;café;impresora,active
+Cowork Norte,cowork-norte,Av. Norte 22,Madrid,España,wifi;parking,active
+Cowork Gràcia,cowork-gracia,C/ Verdi 5,Barcelona,España,wifi;café,active
+Cowork Eixample,cowork-eixample,C/ Balmes 120,Barcelona,España,wifi;terraza,active
+Cowork Ruzafa,cowork-ruzafa,C/ Cádiz 40,Valencia,España,wifi;café;taquillas,active
+Cowork Triana,cowork-triana,C/ Alfarería 8,Sevilla,España,wifi;parking,active
+Cowork Abando,cowork-abando,C/ Gran Vía 1,Bilbao,España,wifi;impresora,active
+Cowork Soho,cowork-soho,C/ Larios 3,Málaga,España,wifi;café,active
